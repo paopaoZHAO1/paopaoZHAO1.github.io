@@ -1,47 +1,7 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Personal Website</title>
-<style>
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; font-family: Arial, sans-serif; color: #263746; background: #fafafa; }
-nav { display: flex; flex-wrap: wrap; gap: 12px 26px; padding: 22px 7%; background: #fff; font-family: ui-monospace, monospace; font-size: 14px; }
-a { color: inherit; }
-nav a { text-decoration: none; }
-nav a:hover, nav a:focus-visible { text-decoration: underline; }
-.hero { min-height: clamp(380px, 48vw, 720px); display: flex; align-items: center; padding: 7%; color: #fff; background: linear-gradient(90deg, rgba(12,26,40,.58), rgba(12,26,40,.16) 68%, rgba(12,26,40,.08)), url('home.jpg') center center / cover no-repeat; background-color: #31495e; }
-.hero h1 { margin: 0 0 12px; font-size: clamp(44px, 7vw, 88px); line-height: 1.06; letter-spacing: -.035em; text-shadow: 0 2px 12px #0004; }
-.hero p { margin: 0; font-size: clamp(17px, 2vw, 24px); line-height: 1.6; text-shadow: 0 1px 8px #0005; }
-section { max-width: 920px; margin: auto; padding: 44px 24px; line-height: 1.8; }
-section + section { border-top: 1px solid #dce2e5; }
-h2 { margin: 0 0 16px; font-family: ui-monospace, monospace; font-size: 26px; }
-.projects { list-style: none; padding: 0; margin: 0; }
-.projects li { display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: space-between; border-bottom: 1px solid #e3e7e9; padding: 12px 0; }
-.status { color: #526675; font-size: .85em; }
-footer { padding: 28px 24px; text-align: center; color: #526675; border-top: 1px solid #dce2e5; font-size: 14px; }
-@media (max-width: 600px) { nav { padding: 16px 6%; gap: 12px 18px; font-size: 13px; } .hero { min-height: 420px; padding: 6%; background-position: center, 52% center; } }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-</style>
-</head>
-<body>
-<nav aria-label="Main navigation">
-<a href="#home">01 : Home</a><a href="#projects">02 : Projects</a><a href="#notes">03 : Notes</a><a href="#about">04 : About</a>
-</nav>
-<header class="hero" id="home"><div><h1>Hello, world.</h1><p>Learning. Exploring. Creating.</p></div></header>
-<main>
-<section id="about"><h2>Hi there!</h2><p>Welcome to my personal website. I am interested in mathematics, physics, computer science, and engineering.</p><p>This is a place to document my learning, experiments, and discoveries.</p></section>
-<section id="projects"><h2>Projects</h2><p>Topics I plan to explore:</p><ul class="projects">
-<li>A* Path Planning <span class="status">Planned</span></li>
-<li>Scientific Data Compression <span class="status">Planned</span></li>
-<li>Sound Source Localization <span class="status">Planned</span></li>
-<li>Autonomous Racing Simulation <span class="status">Planned</span></li>
-<li>Machine Learning <span class="status">Planned</span></li>
-</ul></section>
-<section id="notes"><h2>Learning Notes</h2><p>Mathematics, physics, and computer science. More coming soon.</p></section>
-</main>
-<footer>Est. 2026 — Built with curiosity. · <a href="https://github.com/paopaoZHAO1">GitHub</a></footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A personal website about learning, science and engineering."><title>Home | Personal Website</title><link rel="stylesheet" href="style.css"><script src="main.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to content</a><nav class="nav" aria-label="Main navigation"><a href="index.html" aria-current="page"><span class="navnum">01 :</span> Home</a><a href="projects.html"><span class="navnum">02 :</span> Projects</a><a href="notes.html"><span class="navnum">03 :</span> Notes</a><a href="about.html"><span class="navnum">04 :</span> About</a><a class="github" href="https://github.com/paopaoZHAO1">GitHub ↗</a></nav>
+<main id="main"><header class="hero"><div class="hero-inner"><p class="eyebrow hero-label">A PERSONAL SPACE ON THE INTERNET</p><h1>Hello, world.</h1><p class="hero-sub"><span class="sr-only">Learning. Exploring. Creating.</span><span id="typed" aria-hidden="true">Learning. Exploring. Creating.</span><span class="cursor" aria-hidden="true"></span></p></div><span class="photo-label">From my own camera roll</span></header>
+<div class="wrap home-main"><section class="intro"><div><p class="eyebrow">01 / INTRODUCTION</p><h2>Hi there!</h2><p>Welcome to my personal website. I am interested in mathematics, physics, computer science, and engineering.</p><p>This is a place to document my learning, experiments, and discoveries — one project at a time.</p></div><aside><p class="eyebrow">EXPLORE</p><a class="jump" href="projects.html">Projects <span>↗</span></a><a class="jump" href="notes.html">Learning notes <span>↗</span></a><a class="jump" href="about.html">About me <span>↗</span></a></aside></section>
+<section class="section"><div class="section-head"><div><p class="eyebrow">02 / WHAT I WANT TO EXPLORE</p><h2>Current interests</h2></div><a href="projects.html" class="subtle">All projects ↗</a></div><div class="interest-grid"><article><h3>Algorithms & Robotics</h3><p>Path planning, perception, and autonomous systems.</p></article><article><h3>Scientific Computing</h3><p>Numerical methods, data compression, and scientific experiments.</p></article><article><h3>Machine Learning</h3><p>Computer vision, probability, and data-driven models.</p></article></div></section></div></main>
+<footer><div class="wrap footer-inner"><span>Est. 2026 · Built with curiosity.</span><a href="https://github.com/paopaoZHAO1">GitHub ↗</a></div></footer></body></html>
